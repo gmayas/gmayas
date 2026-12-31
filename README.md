@@ -98,6 +98,50 @@
 
 </div>
 
+<!-- FEATURED PROJECTS & SUCCESS STORIES -->
+
+<hr>
+
+<div align="center">
+
+<h2>🚀 Featured Projects &amp; Success Stories</h2>
+
+<p>Real solutions. Proprietary technology. Business innovation.</p>
+
+<a href="https://gmayasds.site/">
+  <img src="./GMayaS-Featured-Projects.png"
+       width="100%"
+       alt="GMayaS Digital Services - Featured Projects and Success Stories">
+</a>
+
+<br><br>
+
+<a href="https://gmayasds.site/news/Caso-Exito/CORPELYA">
+  <img src="https://img.shields.io/badge/CORPELYA-0078D4?style=for-the-badge">
+</a>
+<a href="https://gmayasds.site/news/Caso-Exito/Asistencia-Plus">
+  <img src="https://img.shields.io/badge/ASISTENCIA_PLUS-0078D4?style=for-the-badge">
+</a>
+<a href="https://gmayasds.site/news/Caso-Exito/Gaby-IA">
+  <img src="https://img.shields.io/badge/GABY_IA-0078D4?style=for-the-badge">
+</a>
+
+<br>
+
+<a href="https://gmayasds.site/news/Caso-Exito/GMayaS-AI">
+  <img src="https://img.shields.io/badge/GMayaS_AI-0099CC?style=for-the-badge">
+</a>
+<a href="https://gmayasds.site/news/Caso-Exito/GMayaS-Clients-IA">
+  <img src="https://img.shields.io/badge/GMayaS_CLIENTS_IA-0099CC?style=for-the-badge">
+</a>
+<a href="https://gmayasds.site/news/Caso-Exito/GMayaS-Human-Verification">
+  <img src="https://img.shields.io/badge/HUMAN_VERIFICATION-0099CC?style=for-the-badge">
+</a>
+
+<h3>Technology that drives your future.</h3>
+
+</div>
+
 <!-- ENGINEERING AND TECHNOLOGY -->
 
 <hr>
