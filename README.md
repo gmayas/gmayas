@@ -1,16 +1,197 @@
-## Hi there 👋
 
-<!--
-**gmayas/gmayas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- CORPORATE PROFILE -->
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <a href="https://gmayasds.site/">
+    <img src="./GMayaS-GitHub-Professional-Profile.png" width="100%" alt="GMayaS Digital Services">
+  </a>
+
+  <br><br>
+
+  <a href="https://gmayasds.site/">
+    <img src="https://img.shields.io/badge/CORPORATE_WEBSITE-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Corporate Website">
+  </a>
+  <a href="https://gmayasds.site/contact">
+    <img src="https://img.shields.io/badge/CONTACT_US-0099CC?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Us">
+  </a>
+  <a href="https://github.com/gmayas">
+    <img src="https://img.shields.io/badge/GITHUB-071B30?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+
+</div>
+
+<!-- TECHNOLOGY ECOSYSTEM -->
+
+<hr>
+
+<div align="center">
+
+  <h2>🌐 Explore Our Technology</h2>
+
+  <table width="100%">
+    <tr>
+      <td align="center" width="50%">
+        <h3>📊 CORPELYA</h3>
+        Business Intelligence &amp; Analytics
+        <br><br>
+        <a href="https://corpelya.gmayasds.site/">
+          <img src="https://img.shields.io/badge/EXPLORE-0078D4?style=for-the-badge" alt="Explore CORPELYA">
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <h3>👥 Asistencia Plus</h3>
+        Intelligent Workforce Attendance
+        <br><br>
+        <a href="https://asistenciaplus.gmayasds.site/">
+          <img src="https://img.shields.io/badge/DEMO-0078D4?style=for-the-badge" alt="Asistencia Plus Demo">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <h3>🤖 Cordelya IA</h3>
+        Enterprise Artificial Intelligence
+        <br><br>
+        <a href="https://corpelya.gmayasds.site/cordelya">
+          <img src="https://img.shields.io/badge/START_CONVERSATION-008CBA?style=for-the-badge" alt="Talk to Cordelya">
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <h3>🧠 GMayaS AI</h3>
+        Universal Central AI Engine
+        <br><br>
+        <a href="https://gmayasds.site/news/Caso-Exito/GMayaS-AI">
+          <img src="https://img.shields.io/badge/DISCOVER-008CBA?style=for-the-badge" alt="Discover GMayaS AI">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <h3>💬 Gaby IA</h3>
+        Corporate AI Assistant
+        <br><br>
+        <a href="https://gmayasds.site/news/Caso-Exito/Gaby-IA">
+          <img src="https://img.shields.io/badge/DISCOVER-0078D4?style=for-the-badge" alt="Discover Gaby IA">
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <h3>🌐 GMayaS Clients IA</h3>
+        Specialized Enterprise AI Assistants
+        <br><br>
+        <a href="https://gmayasds.site/news/Caso-Exito/GMayaS-Clients-IA">
+          <img src="https://img.shields.io/badge/DISCOVER-0078D4?style=for-the-badge" alt="Discover GMayaS Clients IA">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" colspan="2">
+        <h3>🛡️ GMayaS Human Verification</h3>
+        Digital Security &amp; Intelligent Human Verification
+        <br><br>
+        <a href="https://gmayasds.site/news/Caso-Exito/GMayaS-Human-Verification">
+          <img src="https://img.shields.io/badge/DISCOVER-0099CC?style=for-the-badge" alt="Discover Human Verification">
+        </a>
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+<!-- ENGINEERING AND TECHNOLOGY -->
+
+<hr>
+
+<div align="center">
+
+  <h2>⚙️ Engineering &amp; Technology</h2>
+
+  <h3>Software Engineering</h3>
+
+  <img src="https://skillicons.dev/icons?i=react,angular,vite,ts,js,nodejs,nestjs,postgres,mongodb&perline=9" alt="Software Engineering Technologies">
+
+  <br><br>
+
+  <h3>Cloud Infrastructure &amp; DevOps</h3>
+
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,git,github,githubactions,docker,vscode&perline=8" alt="Cloud and DevOps Technologies">
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean">
+  <img src="https://img.shields.io/badge/REST_APIs-0078D4?style=for-the-badge" alt="REST APIs">
+  <img src="https://img.shields.io/badge/CI%2FCD-0099CC?style=for-the-badge" alt="CI/CD">
+  <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-003B70?style=for-the-badge" alt="Artificial Intelligence">
+
+</div>
+
+
+<!-- GITHUB ACTIVITY -->
+
+<hr>
+
+<div align="center">
+
+  <h2>📊 GitHub Activity &amp; Contributions</h2>
+
+  <table width="100%">
+    <tr>
+      <td align="center" width="50%">
+        <img
+          src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gmayas&theme=tokyonight"
+          width="100%"
+          alt="GitHub Statistics">
+      </td>
+      <td align="center" width="50%">
+        <img
+          src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gmayas&theme=tokyonight"
+          width="100%"
+          alt="Programming Languages">
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=gmayas&bg_color=071B30&color=00D4FF&line=008CFF&point=FFFFFF&area=true&custom_title=Software%20Engineering%20Activity"
+    width="100%"
+    alt="Software Engineering Activity">
+
+</div>
+
+<!-- INTERNATIONAL CORPORATE IDENTITY -->
+
+<hr>
+
+<div align="center">
+
+  <h2>🌐 Innovation Without Borders</h2>
+
+  <img src="https://flagcdn.com/w80/mx.png" width="45" alt="Mexico">
+  &nbsp;&nbsp;
+  <img src="https://flagcdn.com/w80/us.png" width="45" alt="USA">
+
+  <h3>MEXICO • USA • INTERNATIONAL MARKET</h3>
+
+  <a href="https://gmayasds.site/">
+    <img src="https://img.shields.io/badge/GMayaS_DIGITAL_SERVICES-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="GMayaS Digital Services">
+  </a>
+
+  <br>
+
+  <img src="https://img.shields.io/badge/CONSULTING-003B70?style=for-the-badge" alt="Consulting">
+  <img src="https://img.shields.io/badge/CLOUD-0078D4?style=for-the-badge" alt="Cloud">
+  <img src="https://img.shields.io/badge/SOFTWARE-009FC7?style=for-the-badge" alt="Software">
+
+  <h3>Technology that drives your future.</h3>
+
+  <i>Innovación tecnológica sin fronteras.</i>
+
+  
+  <a href="https://gmayasds.site/">www.gmayasds.site</a>
+
+  
+  <sub>© 2026 GMayaS Digital Services</sub>
+
+</div>
