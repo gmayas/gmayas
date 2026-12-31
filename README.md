@@ -125,7 +125,6 @@
 
 </div>
 
-
 <!-- SOFTWARE ENGINEERING & ARCHITECTURE -->
 
 <hr>
@@ -195,6 +194,36 @@
   <img src="https://img.shields.io/badge/SOFTWARE_QUALITY-003B70?style=for-the-badge">
 
   <h3>Ideas • Solutions • Results</h3>
+
+</div>
+
+<!-- ENTERPRISE AI ARCHITECTURE -->
+
+<hr>
+
+<div align="center">
+
+  <h2>🧠 Enterprise AI Architecture</h2>
+
+  <p>
+    Our proprietary artificial intelligence ecosystem.
+  </p>
+
+  <a href="https://gmayasds.site/news/Caso-Exito/GMayaS-AI">
+    <img src="./GMayaS-Enterprise-AI-Architecture.png"
+         width="100%"
+         alt="GMayaS Enterprise AI Architecture">
+  </a>
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/PROPRIETARY_TECHNOLOGY-003B70?style=for-the-badge">
+  <img src="https://img.shields.io/badge/ENTERPRISE_AI-0078D4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/SYSTEM_INTEGRATION-0099CC?style=for-the-badge">
+
+  <p>
+    <i>Conceptual architecture of the GMayaS AI ecosystem.</i>
+  </p>
 
 </div>
 
