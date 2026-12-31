@@ -9,13 +9,13 @@
   <br><br>
 
   <a href="https://gmayasds.site/">
-    <img src="https://img.shields.io/badge/CORPORATE_WEBSITE-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Corporate Website">
+    <img src="https://img.shields.io/badge/CORPORATE_WEBSITE-0078D4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Corporate Website">
   </a>
   <a href="https://gmayasds.site/contact">
-    <img src="https://img.shields.io/badge/CONTACT_US-0099CC?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Us">
+    <img src="https://img.shields.io/badge/CONTACT_US-0099CC?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contact Us">
   </a>
   <a href="https://github.com/gmayas">
-    <img src="https://img.shields.io/badge/GITHUB-071B30?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GITHUB-071B30?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
   </a>
 
 </div>
@@ -149,17 +149,17 @@
 
   <h3>Software Engineering</h3>
 
-  <img src="https://skillicons.dev/icons?i=react,angular,vite,ts,js,nodejs,nestjs,postgres,mongodb&perline=9" alt="Software Engineering Technologies">
+  <img src="https://skillicons.dev/icons?i=react,angular,vite,ts,js,nodejs,nestjs,postgres,mongodb&amp;perline=9" alt="Software Engineering Technologies">
 
   <br><br>
 
   <h3>Cloud Infrastructure &amp; DevOps</h3>
 
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,git,github,githubactions,docker,vscode&perline=8" alt="Cloud and DevOps Technologies">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,git,github,githubactions,docker,vscode&amp;perline=8" alt="Cloud and DevOps Technologies">
 
   <br><br>
 
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean">
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&amp;logo=digitalocean&amp;logoColor=white" alt="DigitalOcean">
   <img src="https://img.shields.io/badge/REST_APIs-0078D4?style=for-the-badge" alt="REST APIs">
   <img src="https://img.shields.io/badge/CI%2FCD-0099CC?style=for-the-badge" alt="CI/CD">
   <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-003B70?style=for-the-badge" alt="Artificial Intelligence">
@@ -277,17 +277,53 @@
   <table width="100%">
     <tr>
       <td align="center" width="50%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gmayas&theme=tokyonight" width="100%" alt="GitHub Statistics">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gmayas&amp;theme=tokyonight" width="100%" alt="GitHub Statistics">
       </td>
       <td align="center" width="50%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gmayas&theme=tokyonight" width="100%" alt="Programming Languages">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gmayas&amp;theme=tokyonight" width="100%" alt="Programming Languages">
       </td>
     </tr>
   </table>
 
   <br>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gmayas&bg_color=071B30&color=00D4FF&line=008CFF&point=FFFFFF&area=true&custom_title=Software%20Engineering%20Activity" width="100%" alt="Software Engineering Activity">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gmayas&amp;bg_color=071B30&amp;color=00D4FF&amp;line=008CFF&amp;point=FFFFFF&amp;area=true&amp;custom_title=Software%20Engineering%20Activity" width="100%" alt="Software Engineering Activity">
+
+</div>
+
+<!-- PROFESSIONAL NETWORK -->
+
+<hr>
+
+<div align="center">
+
+  <h2>🌐 Connect With Me</h2>
+
+  <p>Let's connect, collaborate and build the future of technology.</p>
+
+  <h3>Gabriel Maya Sánchez</h3>
+
+  <p>Founder &amp; CEO | Full Stack Developer</p>
+
+  <a href="https://www.linkedin.com/company/gmayas-digital-services/home/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="GMayaS Digital Services on LinkedIn">
+  </a>
+
+  <a href="https://www.facebook.com/profile.php?id=61593151110017">
+    <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="GMayaS Digital Services on Facebook">
+  </a>
+
+  <a href="https://gmayasds.site/">
+    <img src="https://img.shields.io/badge/WEBSITE-0078D4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Corporate Website">
+  </a>
+
+  <a href="https://gmayasds.site/contact">
+    <img src="https://img.shields.io/badge/CONTACT-0099CC?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Business Contact">
+  </a>
+
+  <h3>GMayaS Digital Services</h3>
+
+  <p>CONSULTING • CLOUD • SOFTWARE</p>
 
 </div>
 
@@ -301,12 +337,12 @@
 
   <img src="https://flagcdn.com/w80/mx.png" width="45" alt="Mexico">
   &nbsp;&nbsp;
-  <img src="https://flagcdn.com/w80/us.png" width="45" alt="USA">
+  <img src="https://flagcdn.com/w80/us.png" width="45" alt="United States of America">
 
   <h3>MEXICO • USA • INTERNATIONAL MARKET</h3>
 
   <a href="https://gmayasds.site/">
-    <img src="https://img.shields.io/badge/GMayaS_DIGITAL_SERVICES-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="GMayaS Digital Services">
+    <img src="https://img.shields.io/badge/GMayaS_DIGITAL_SERVICES-0078D4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="GMayaS Digital Services">
   </a>
 
   <br><br>
