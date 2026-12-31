@@ -126,6 +126,78 @@
 </div>
 
 
+<!-- SOFTWARE ENGINEERING & ARCHITECTURE -->
+
+<hr>
+
+<div align="center">
+
+  <h2>🏗️ Software Engineering &amp; Architecture</h2>
+
+  <p>
+    From business requirements to secure, scalable and reliable digital solutions.
+  </p>
+
+  <table width="100%">
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/01-ANALYSIS-0078D4?style=for-the-badge">
+        <h3>📋 Requirements</h3>
+        Business Analysis<br>
+        Technical Requirements<br>
+        Project Planning
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/02-ARCHITECTURE-0078D4?style=for-the-badge">
+        <h3>🏗️ Architecture</h3>
+        Software Design<br>
+        System Integration<br>
+        Database Engineering
+      </td>
+      <td align="center" width="33%">
+        <img src="https://img.shields.io/badge/03-DEVELOPMENT-0078D4?style=for-the-badge">
+        <h3>💻 Development</h3>
+        Full Stack Engineering<br>
+        AI-Assisted Development<br>
+        Agile &amp; Scrum
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://img.shields.io/badge/04-QUALITY-0099CC?style=for-the-badge">
+        <h3>🛡️ Quality &amp; Security</h3>
+        Automated Testing<br>
+        Security Validation<br>
+        Software Quality
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/05-PRODUCTION-0099CC?style=for-the-badge">
+        <h3>☁️ Cloud &amp; DevOps</h3>
+        CI/CD Pipelines<br>
+        Controlled Deployment<br>
+        Backup &amp; Rollback
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/06-EVOLUTION-0099CC?style=for-the-badge">
+        <h3>📈 Continuous Improvement</h3>
+        Performance Optimization<br>
+        Technical Documentation<br>
+        Technology Evolution
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <img src="https://img.shields.io/badge/SCRUM-003B70?style=for-the-badge">
+  <img src="https://img.shields.io/badge/DEVOPS-0078D4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/AI_ENGINEERING-0099CC?style=for-the-badge">
+  <img src="https://img.shields.io/badge/SOFTWARE_QUALITY-003B70?style=for-the-badge">
+
+  <h3>Ideas • Solutions • Results</h3>
+
+</div>
+
 <!-- GITHUB ACTIVITY -->
 
 <hr>
