@@ -355,11 +355,11 @@
 
   <i>Innovación tecnológica sin fronteras.</i>
 
-  <br><br>
+  <br>
 
   <a href="https://gmayasds.site/">www.gmayasds.site</a>
 
-  <br><br>
+  <br>
 
   <sub>© 2026 GMayaS Digital Services</sub>
 
