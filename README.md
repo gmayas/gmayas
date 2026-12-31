@@ -1,4 +1,3 @@
-
 <!-- CORPORATE PROFILE -->
 
 <div align="center">
@@ -21,6 +20,46 @@
 
 </div>
 
+<!-- FEATURED PROJECTS & SUCCESS STORIES -->
+
+<hr>
+
+<div align="center">
+
+  <h2>🚀 Featured Projects &amp; Success Stories</h2>
+
+  <p>Real solutions. Proprietary technology. Business innovation.</p>
+
+  <a href="https://gmayasds.site/">
+    <img src="./GMayaS-Featured-Projects.png" width="100%" alt="GMayaS Digital Services - Featured Projects and Success Stories">
+  </a>
+
+  <br><br>
+
+  <a href="https://gmayasds.site/news/Caso-Exito/CORPELYA">
+    <img src="https://img.shields.io/badge/CORPELYA-0078D4?style=for-the-badge" alt="CORPELYA Success Story">
+  </a>
+  <a href="https://gmayasds.site/news/Caso-Exito/Asistencia-Plus">
+    <img src="https://img.shields.io/badge/ASISTENCIA_PLUS-0078D4?style=for-the-badge" alt="Asistencia Plus Success Story">
+  </a>
+  <a href="https://gmayasds.site/news/Caso-Exito/Gaby-IA">
+    <img src="https://img.shields.io/badge/GABY_IA-0078D4?style=for-the-badge" alt="Gaby IA Success Story">
+  </a>
+
+  <br>
+
+  <a href="https://gmayasds.site/news/Caso-Exito/GMayaS-AI">
+    <img src="https://img.shields.io/badge/GMayaS_AI-0099CC?style=for-the-badge" alt="GMayaS AI Success Story">
+  </a>
+  <a href="https://gmayasds.site/news/Caso-Exito/GMayaS-Clients-IA">
+    <img src="https://img.shields.io/badge/GMayaS_CLIENTS_IA-0099CC?style=for-the-badge" alt="GMayaS Clients IA Success Story">
+  </a>
+  <a href="https://gmayasds.site/news/Caso-Exito/GMayaS-Human-Verification">
+    <img src="https://img.shields.io/badge/HUMAN_VERIFICATION-0099CC?style=for-the-badge" alt="Human Verification Success Story">
+  </a>
+
+</div>
+
 <!-- TECHNOLOGY ECOSYSTEM -->
 
 <hr>
@@ -28,6 +67,8 @@
 <div align="center">
 
   <h2>🌐 Explore Our Technology</h2>
+
+  <p>Discover our digital platforms and intelligent enterprise solutions.</p>
 
   <table width="100%">
     <tr>
@@ -98,50 +139,6 @@
 
 </div>
 
-<!-- FEATURED PROJECTS & SUCCESS STORIES -->
-
-<hr>
-
-<div align="center">
-
-<h2>🚀 Featured Projects &amp; Success Stories</h2>
-
-<p>Real solutions. Proprietary technology. Business innovation.</p>
-
-<a href="https://gmayasds.site/">
-  <img src="./GMayaS-Featured-Projects.png"
-       width="100%"
-       alt="GMayaS Digital Services - Featured Projects and Success Stories">
-</a>
-
-<br><br>
-
-<a href="https://gmayasds.site/news/Caso-Exito/CORPELYA">
-  <img src="https://img.shields.io/badge/CORPELYA-0078D4?style=for-the-badge">
-</a>
-<a href="https://gmayasds.site/news/Caso-Exito/Asistencia-Plus">
-  <img src="https://img.shields.io/badge/ASISTENCIA_PLUS-0078D4?style=for-the-badge">
-</a>
-<a href="https://gmayasds.site/news/Caso-Exito/Gaby-IA">
-  <img src="https://img.shields.io/badge/GABY_IA-0078D4?style=for-the-badge">
-</a>
-
-<br>
-
-<a href="https://gmayasds.site/news/Caso-Exito/GMayaS-AI">
-  <img src="https://img.shields.io/badge/GMayaS_AI-0099CC?style=for-the-badge">
-</a>
-<a href="https://gmayasds.site/news/Caso-Exito/GMayaS-Clients-IA">
-  <img src="https://img.shields.io/badge/GMayaS_CLIENTS_IA-0099CC?style=for-the-badge">
-</a>
-<a href="https://gmayasds.site/news/Caso-Exito/GMayaS-Human-Verification">
-  <img src="https://img.shields.io/badge/HUMAN_VERIFICATION-0099CC?style=for-the-badge">
-</a>
-
-<h3>Technology that drives your future.</h3>
-
-</div>
-
 <!-- ENGINEERING AND TECHNOLOGY -->
 
 <hr>
@@ -184,21 +181,21 @@
   <table width="100%">
     <tr>
       <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/01-ANALYSIS-0078D4?style=for-the-badge">
+        <img src="https://img.shields.io/badge/01-ANALYSIS-0078D4?style=for-the-badge" alt="Analysis">
         <h3>📋 Requirements</h3>
         Business Analysis<br>
         Technical Requirements<br>
         Project Planning
       </td>
       <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/02-ARCHITECTURE-0078D4?style=for-the-badge">
+        <img src="https://img.shields.io/badge/02-ARCHITECTURE-0078D4?style=for-the-badge" alt="Architecture">
         <h3>🏗️ Architecture</h3>
         Software Design<br>
         System Integration<br>
         Database Engineering
       </td>
       <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/03-DEVELOPMENT-0078D4?style=for-the-badge">
+        <img src="https://img.shields.io/badge/03-DEVELOPMENT-0078D4?style=for-the-badge" alt="Development">
         <h3>💻 Development</h3>
         Full Stack Engineering<br>
         AI-Assisted Development<br>
@@ -207,21 +204,21 @@
     </tr>
     <tr>
       <td align="center">
-        <img src="https://img.shields.io/badge/04-QUALITY-0099CC?style=for-the-badge">
+        <img src="https://img.shields.io/badge/04-QUALITY-0099CC?style=for-the-badge" alt="Quality">
         <h3>🛡️ Quality &amp; Security</h3>
         Automated Testing<br>
         Security Validation<br>
         Software Quality
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/05-PRODUCTION-0099CC?style=for-the-badge">
+        <img src="https://img.shields.io/badge/05-PRODUCTION-0099CC?style=for-the-badge" alt="Production">
         <h3>☁️ Cloud &amp; DevOps</h3>
         CI/CD Pipelines<br>
         Controlled Deployment<br>
         Backup &amp; Rollback
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/06-EVOLUTION-0099CC?style=for-the-badge">
+        <img src="https://img.shields.io/badge/06-EVOLUTION-0099CC?style=for-the-badge" alt="Evolution">
         <h3>📈 Continuous Improvement</h3>
         Performance Optimization<br>
         Technical Documentation<br>
@@ -232,10 +229,10 @@
 
   <br>
 
-  <img src="https://img.shields.io/badge/SCRUM-003B70?style=for-the-badge">
-  <img src="https://img.shields.io/badge/DEVOPS-0078D4?style=for-the-badge">
-  <img src="https://img.shields.io/badge/AI_ENGINEERING-0099CC?style=for-the-badge">
-  <img src="https://img.shields.io/badge/SOFTWARE_QUALITY-003B70?style=for-the-badge">
+  <img src="https://img.shields.io/badge/SCRUM-003B70?style=for-the-badge" alt="Scrum">
+  <img src="https://img.shields.io/badge/DEVOPS-0078D4?style=for-the-badge" alt="DevOps">
+  <img src="https://img.shields.io/badge/AI_ENGINEERING-0099CC?style=for-the-badge" alt="AI Engineering">
+  <img src="https://img.shields.io/badge/SOFTWARE_QUALITY-003B70?style=for-the-badge" alt="Software Quality">
 
   <h3>Ideas • Solutions • Results</h3>
 
@@ -254,16 +251,14 @@
   </p>
 
   <a href="https://gmayasds.site/news/Caso-Exito/GMayaS-AI">
-    <img src="./GMayaS-Enterprise-AI-Architecture.png"
-         width="100%"
-         alt="GMayaS Enterprise AI Architecture">
+    <img src="./GMayaS-Enterprise-AI-Architecture.png" width="100%" alt="GMayaS Enterprise AI Architecture">
   </a>
 
   <br><br>
 
-  <img src="https://img.shields.io/badge/PROPRIETARY_TECHNOLOGY-003B70?style=for-the-badge">
-  <img src="https://img.shields.io/badge/ENTERPRISE_AI-0078D4?style=for-the-badge">
-  <img src="https://img.shields.io/badge/SYSTEM_INTEGRATION-0099CC?style=for-the-badge">
+  <img src="https://img.shields.io/badge/PROPRIETARY_TECHNOLOGY-003B70?style=for-the-badge" alt="Proprietary Technology">
+  <img src="https://img.shields.io/badge/ENTERPRISE_AI-0078D4?style=for-the-badge" alt="Enterprise AI">
+  <img src="https://img.shields.io/badge/SYSTEM_INTEGRATION-0099CC?style=for-the-badge" alt="System Integration">
 
   <p>
     <i>Conceptual architecture of the GMayaS AI ecosystem.</i>
@@ -282,26 +277,17 @@
   <table width="100%">
     <tr>
       <td align="center" width="50%">
-        <img
-          src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gmayas&theme=tokyonight"
-          width="100%"
-          alt="GitHub Statistics">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gmayas&theme=tokyonight" width="100%" alt="GitHub Statistics">
       </td>
       <td align="center" width="50%">
-        <img
-          src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gmayas&theme=tokyonight"
-          width="100%"
-          alt="Programming Languages">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gmayas&theme=tokyonight" width="100%" alt="Programming Languages">
       </td>
     </tr>
   </table>
 
   <br>
 
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=gmayas&bg_color=071B30&color=00D4FF&line=008CFF&point=FFFFFF&area=true&custom_title=Software%20Engineering%20Activity"
-    width="100%"
-    alt="Software Engineering Activity">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gmayas&bg_color=071B30&color=00D4FF&line=008CFF&point=FFFFFF&area=true&custom_title=Software%20Engineering%20Activity" width="100%" alt="Software Engineering Activity">
 
 </div>
 
@@ -323,7 +309,7 @@
     <img src="https://img.shields.io/badge/GMayaS_DIGITAL_SERVICES-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="GMayaS Digital Services">
   </a>
 
-  <br>
+  <br><br>
 
   <img src="https://img.shields.io/badge/CONSULTING-003B70?style=for-the-badge" alt="Consulting">
   <img src="https://img.shields.io/badge/CLOUD-0078D4?style=for-the-badge" alt="Cloud">
@@ -333,10 +319,12 @@
 
   <i>Innovación tecnológica sin fronteras.</i>
 
-  
+  <br><br>
+
   <a href="https://gmayasds.site/">www.gmayasds.site</a>
 
-  
+  <br><br>
+
   <sub>© 2026 GMayaS Digital Services</sub>
 
 </div>
